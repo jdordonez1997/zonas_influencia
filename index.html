@@ -125,7 +125,28 @@
             return this._div;
         };
         title.update = function () {
-            this._div.innerHTML = '<h2>Zonas de Influencia de Infraestructura Estratégica y Predios Aprobados del Banco de Suelo Nacional</h2>';
+            this._div.innerHTML = `
+<div style="
+background:rgba(255,255,255,0.9);
+padding:10px 15px;
+border-radius:8px;
+font-family:Arial;
+box-shadow:0 2px 6px rgba(0,0,0,0.3);
+max-width:400px;
+">
+
+<h2 style="margin:0; font-size:16px;">
+Zonas de Influencia de Infraestructura Estratégica y Predios Aprobados del Banco de Suelo Nacional
+</h2>
+
+<div style="margin-top:8px; font-size:13px; line-height:1.4;">
+<b>Presupuesto estimado para construcción de viviendas en áreas de influencia:</b><br>
+PETROECUADOR: $ 10'000.000,00<br>
+CELEC: (por definir)
+</div>
+
+</div>
+`;
         };
         title.addTo(map);
         var zoomControl = L.control.zoom({
